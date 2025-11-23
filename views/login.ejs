@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEONE - Iniciar Sesión</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header class="cabecera-principal">
+        <div class="logo">CINEONE</div>
+        <nav>
+            <ul>
+                <li><a href="/">Inicio</a></li>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/contacto">Soporte</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="seccion-login">
+        <div class="contenedor-blanco">
+            <h1>Iniciar Sesión</h1>
+            <p>Introduce tus credenciales para acceder a tu colección personal de películas.</p>
+
+            <div class="formulario-contenedor">
+                <!-- Ajuste: El formulario debe enviarse a la ruta de login para que el servidor redirija al inicio -->
+                <form action="/login" method="post" class="formulario-autenticacion">                   
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" required>
+
+                    <label for="contrasena">Contraseña</label>
+                    <input type="password" id="contrasena" name="contrasena" required>
+                    
+                    <button type="submit" class="btn-enviar">Iniciar Sesión</button>
+                </form>
+                <p class="navegacion-secundaria">
+                    ¿Necesitas ayuda? <a href="/contacto">Contáctanos</a>
+                </p>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 CINEONE. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
