@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "nombre": "Mariana Alvarez",
+      "email": "mariana@gmail.com",
+      "password": "1234",
+      "copias": [
+        { "idCopia": 101, "idPelicula": 1 },
+        { "idCopia": 201, "idPelicula": 2 }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Cris",
+      "email": "cris@gmail.com",
+      "password": "1234",
+      "copias": [
+        { "idCopia": 302, "idPelicula": 3 }
+      ]
+    }
+  ]

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CINEONE - Detalle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<header class="cabecera-principal">
+  <div class="logo">CINEONE</div>
+  <nav>
+    <ul>
+      <li><a href="/catalogo">Catalogo</a></li>
+      <li><a href="/logout">Cerrar sesion</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="seccion-login">
+  <div class="contenedor-blanco">
+
+    <h1><%= pelicula.titulo %></h1>
+<img src="<%= pelicula.imagen %>" alt="Imagen de <%= pelicula.titulo %>" style="width:100%; max-width:300px; margin:1rem auto; display:block;">
+    <p><strong>Genero:</strong> <%= pelicula.genero %></p>
+    <p><strong>Anio:</strong> <%= pelicula.anio %></p>
+    <p><strong>Director:</strong> <%= pelicula.director %></p>
+
+    <p style="margin-top: 1rem;"><%= pelicula.descripcion %></p>
+
+    <h2 style="margin-top: 2rem;">Copias disponibles</h2>
+
+    <ul style="margin-top: 1rem;">
+      <% pelicula.copias.forEach(function(copia) { %>
+        <li>
+          <strong><%= copia.formato %></strong> - <%= copia.estado %>
+        </li>
+      <% }); %>
+    </ul>
+
+    <a href="/catalogo" class="btn-enviar" style="margin-top: 2rem;">
+      Volver al catalogo
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 CINEONE. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

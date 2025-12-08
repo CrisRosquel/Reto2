@@ -7,41 +7,55 @@
     <link rel="stylesheet" href="/stylesheets/style.css">
 </head>
 <body>
-    <header class="cabecera-principal">
-        <div class="logo">CINEONE</div>
-        <nav>
-            <ul>
-                <li><a href="/">Inicio</a></li>
-                <li><a href="/login">Login</a></li>
-                <li><a href="/contacto">Soporte</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main class="seccion-login">
-        <div class="contenedor-blanco">
-            <h1>Iniciar Sesión</h1>
-            <p>Introduce tus credenciales para acceder a tu colección personal de películas.</p>
 
-            <div class="formulario-contenedor">
-                <!-- Ajuste: El formulario debe enviarse a la ruta de login para que el servidor redirija al inicio -->
-                <form action="/login" method="post" class="formulario-autenticacion">                   
-                    <label for="correo">Correo Electrónico</label>
-                    <input type="email" id="correo" name="correo" required>
+<header class="cabecera-principal">
+    <div class="logo">CINEONE</div>
+    <nav>
+        <ul>
+            <li><a href="/">Inicio</a></li>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/contacto">Soporte</a></li>
+        </ul>
+    </nav>
+</header>
 
-                    <label for="contrasena">Contraseña</label>
-                    <input type="password" id="contrasena" name="contrasena" required>
-                    
-                    <button type="submit" class="btn-enviar">Iniciar Sesión</button>
-                </form>
-                <p class="navegacion-secundaria">
-                    ¿Necesitas ayuda? <a href="/contacto">Contáctanos</a>
-                </p>
-            </div>
+<main class="seccion-login">
+    <div class="contenedor-blanco">
+
+        <h1>Iniciar Sesión</h1>
+        <% if (typeof error !== 'undefined') { %>
+            <p style="color:red; font-weight:bold; margin-bottom:1rem;">
+              <%= error %>
+            </p>
+          <% } %>
+        <p>Introduce tus credenciales para acceder a tu colección personal de películas.</p>
+
+        <div class="formulario-contenedor">
+
+            <form action="/login" method="post" class="formulario-autenticacion">
+
+                <label for="correo">Correo Electrónico</label>
+                <input type="email" id="correo" name="email" required>
+
+                <label for="contrasena">Contraseña</label>
+                <input type="password" id="contrasena" name="password" required>
+
+                <button type="submit" class="btn-enviar">Iniciar Sesión</button>
+
+            </form>
+
+            <p class="navegacion-secundaria">
+                ¿Necesitas ayuda? <a href="/contacto">Contáctanos</a>
+            </p>
+
         </div>
-    </main>
-    
-    <footer>
-        <p>&copy; 2025 CINEONE. Todos los derechos reservados.</p>
-    </footer>
+
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 CINEONE. Todos los derechos reservados.</p>
+</footer>
+
 </body>
 </html>

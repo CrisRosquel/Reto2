@@ -1,0 +1,38 @@
+[
+    {
+      "id": 1,
+      "titulo": "Interstellar",
+      "genero": "Ciencia ficcion",
+      "anio": 2014,
+      "director": "Christopher Nolan",
+      "descripcion": "Exploracion espacial",
+      "imagen": "/images/interstellar.jpg",
+      "copias": [
+        { "idCopia": 101, "formato": "Blu-ray", "estado": "Disponible" }
+      ]
+    },
+    {
+      "id": 2,
+      "titulo": "La La Land",
+      "genero": "Musical",
+      "anio": 2016,
+      "director": "Damien Chazelle",
+      "descripcion": "Historia de amor en Los Angeles",
+      "imagen": "/images/lalaland.jpg",
+      "copias": [
+        { "idCopia": 201, "formato": "Digital", "estado": "Disponible" }
+      ]
+    },
+    {
+      "id": 3,
+      "titulo": "El Padrino",
+      "genero": "Drama",
+      "anio": 1972,
+      "director": "Francis Ford Coppola",
+      "descripcion": "Historia de la familia Corleone",
+      "imagen": "/images/elpadrino.jpg",
+      "copias": [
+        { "idCopia": 302, "formato": "DVD", "estado": "Disponible" }
+      ]
+    }
+  ]

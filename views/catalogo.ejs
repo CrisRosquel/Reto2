@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CINEONE - Catalogo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<header class="cabecera-principal">
+  <div class="logo">CINEONE</div>
+  <nav>
+    <ul>
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/catalogo">Catalogo</a></li>
+      <li><a href="/logout">Cerrar sesion</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero-introduccion">
+    <div class="contenedor-hero">
+      <h1>Catalogo de peliculas</h1>
+      <p>Bienvenido <%= usuario.nombre %></p>
+    </div>
+  </section>
+
+  <section class="listado-simulado-recientes">
+
+    <h2>Nuestras peliculas</h2>
+
+    <div class="grid-peliculas-simuladas">
+
+      <% peliculas.forEach(function(pelicula) { %>
+
+        <article class="tarjeta-simulada">
+            <img src="<%= pelicula.imagen %>" alt="Imagen de <%= pelicula.titulo %>">
+          <h3><%= pelicula.titulo %></h3>
+          <p><strong>Genero:</strong> <%= pelicula.genero %></p>
+          <p><strong>Anio:</strong> <%= pelicula.anio %></p>
+          <p><strong>Director:</strong> <%= pelicula.director %></p>
+
+          <a href="/pelicula/<%= pelicula.id %>" class="btn-principal">
+            Ver detalle
+          </a>
+
+        </article>
+
+      <% }); %>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 CINEONE. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

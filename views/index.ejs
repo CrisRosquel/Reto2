@@ -1,11 +1,62 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title><%= title %></title>
-    <link rel='stylesheet' href='/stylesheets/style.css' />
-  </head>
-  <body>
-    <h1><%= title %></h1>
-    <p>Welcome to <%= title %></p>
-  </body>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>CINEONE - Inicio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<header class="cabecera-principal">
+  <div class="logo">CINEONE</div>
+  <nav>
+    <ul>
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/login">Login</a></li>
+      <li><a href="/contacto">Soporte</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero-introduccion">
+    <div class="contenedor-hero">
+      <h1>Tu videoteca digital</h1>
+      <p>Accede a tu colección personal de peliculas en cualquier momento</p>
+      <a href="/login" class="btn-principal">Acceder</a>
+    </div>
+  </section>
+
+  <section class="listado-simulado-recientes">
+    <h2>Peliculas destacadas</h2>
+
+    <div class="grid-peliculas-simuladas">
+
+      <article class="tarjeta-simulada">
+        <h3>Interstellar</h3>
+        <p>Ciencia ficcion</p>
+      </article>
+
+      <article class="tarjeta-simulada">
+        <h3>La La Land</h3>
+        <p>Musical</p>
+      </article>
+
+      <article class="tarjeta-simulada">
+        <h3>El Padrino</h3>
+        <p>Drama</p>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 CINEONE</p>
+</footer>
+
+</body>
 </html>
